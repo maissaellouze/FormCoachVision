@@ -1,0 +1,11 @@
+# Python 3.10 a 3.12 recommande
+numpy<2
+opencv-python==4.9.0.80
+mediapipe==0.10.14
+ultralytics>=8.3
+pandas
+scikit-learn
+streamlit
+pytest
+matplotlib
+imageio-ffmpeg
