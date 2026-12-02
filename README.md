@@ -333,7 +333,3 @@ PY
 | H.264 | worker avec `--out` | lecture navigateur |
 | Dataset | `record_dataset.py` | MP4 + ligne CSV |
 | Random Forest | `train_classifier.py` | accuracy/F1 |
-
-# Confidentialité
-
-Avant de publier des vidéos ou datasets personnels, anonymiser les participants et obtenir leur accord. Les grosses vidéos, poids et données personnelles ne devraient pas être déposés dans Git.
